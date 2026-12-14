@@ -18,6 +18,8 @@ import {TOTAL as INNA_DURATION} from './inna/content';
 import {DURATION as RAGNAR_DURATION} from './alpha-ragnar/content';
 import {IntroUrbexeur16} from './urbexeur16/IntroUrbexeur16';
 import {DURATION as URBEXEUR16_DURATION} from './urbexeur16/content';
+import {IntroUrbexeur16Premium} from './urbexeur16-premium/IntroUrbexeur16Premium';
+import {DURATION as URBEXEUR16_PREMIUM_DURATION} from './urbexeur16-premium/content';
 import './theme';
 
 const SIZE = {width: 1080, height: 1920, fps: FPS};
@@ -27,6 +29,7 @@ export const RemotionRoot: React.FC = () => (
 		<Composition id="IntroUrbexFrance" component={IntroUrbex} durationInFrames={INTRO_DURATION} width={1920} height={1080} fps={FPS} />
 		<Composition id="OutroUrbexFrance" component={OutroUrbex} durationInFrames={OUTRO_DURATION} width={1920} height={1080} fps={FPS} />
 		<Composition id="IntroUrbexeurDu16" component={IntroUrbexeur16} durationInFrames={URBEXEUR16_DURATION} width={1920} height={1080} fps={FPS} />
+		<Composition id="IntroUrbexeurDu16Premium" component={IntroUrbexeur16Premium} durationInFrames={URBEXEUR16_PREMIUM_DURATION} width={1920} height={1080} fps={FPS} />
 		<Composition id="IntroAlphaRagnar" component={AlphaRagnar} durationInFrames={RAGNAR_DURATION} width={1920} height={1080} fps={FPS} />
 		<Composition id="InnaFideliteParrainage" component={InnaFidelite} durationInFrames={INNA_DURATION} width={1080} height={1920} fps={FPS} />
 		<Folder name="Abonne-toi">

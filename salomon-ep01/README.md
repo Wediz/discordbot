@@ -261,3 +261,31 @@ Faite avec ton logo et ta photo, tels quels (rangés dans `public/assets/urbexeu
 - **Son** (musique + bruitages synthétisés, sans droits) : `npm run audio:urbexeur16` → `public/audio/urbexeur16.wav`.
   Si tu changes un moment dans `T`, mets la même valeur en haut de `scripts/urbexeur16_audio.py`.
 - **Export** : `npm run render:urbexeur16` (son normalisé à −14 LUFS, le niveau de YouTube).
+
+---
+
+# Intro PREMIUM URBEXEUR DU 16 (14 s, YouTube 16:9 — 1920×1080)
+
+Composition **IntroUrbexeurDu16Premium**. Vidéo : `out/intro-urbexeur-du-16-premium.mp4`.
+Version « motion design » de l'intro, avec ta photo détourée et ton logo.
+
+| Temps | Contenu |
+|---|---|
+| 0 → 1 s | Noir, grondement de hangar. Un trait de lumière traverse l'écran, puis le cadre cinéma (2,39:1) s'ouvre |
+| 1 → 3 s | Tu es en silhouette devant les fenêtres (rayons de lumière, poussière). Les coordonnées se décodent en bas à gauche. Ta lampe grésille puis s'allume : reflet d'objectif |
+| 3 s | La caméra recule d'un coup : **EXPLORE** monte lettre par lettre, *derrière toi* |
+| 4,8 s | **DÉCOUVRE** se dessine en contour, puis se remplit de lumière (travelling latéral) |
+| 6,6 s | **PARTAGE** claque en orange, puis la caméra plonge dans ta lampe jusqu'à l'éblouissement |
+| 7,8 s | Un diaphragme d'objectif (bague gravée « URBEXEUR DU 16 ») s'ouvre sur ton logo flou |
+| 8,9 → 9,5 s | Les 4 anneaux du logo tournent et se verrouillent un par un, la mise au point se fait |
+| 9,6 s | IMPACT : onde de choc, étincelles, le badge devient un objet en relief qui pivote |
+| 10 → 12 s | Les verres du masque s'allument, étincelles autour de l'anneau, reflets sur le métal, slogan qui se décode |
+| 12 → 14 s | Dernier impact, éclat d'étoile, fondu au noir |
+
+- **Textes et rythme** : `src/urbexeur16-premium/content.ts` (`WORDS`, `TAGLINE`, `LABEL`, `COORDS`, `T`).
+- **Calques photo** : `npm run assets:urbexeur16-premium` (Python : `pip install rembg onnxruntime opencv-python-headless`).
+  Il détoure la photo (`person.webp`) et fabrique le décor seul (`plate.jpg`) pour glisser les mots
+  entre les deux. Le modèle de détourage gratuit se télécharge une fois depuis GitHub.
+- **Son** (100 % synthèse, sans droits) : `npm run audio:urbexeur16-premium`.
+  Si tu changes un moment dans `T`, mets la même valeur en haut de `scripts/urbexeur16_premium_audio.py`.
+- **Export** : `npm run render:urbexeur16-premium` (son normalisé à −14 LUFS).

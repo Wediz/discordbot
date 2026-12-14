@@ -234,3 +234,30 @@ S'abonner (→ Abonné ✓) puis la cloche, « Merci pour le soutien ! ♥ », e
 **Dans DaVinci** : glisse le `.mov` sur une piste au-dessus de ta vidéo, au moment voulu
 (souvent vers 30 s – 1 min, puis à la fin). Si le fond apparaît noir : clic droit sur le clip dans
 le Media Pool → Clip Attributes → Alpha Mode : Straight.
+
+---
+
+# Intro URBEXEUR DU 16 (11 s, YouTube 16:9 — 1920×1080)
+
+Composition **IntroUrbexeurDu16**. Vidéo : `out/intro-urbexeur-du-16.mp4`.
+Faite avec ton logo et ta photo, tels quels (rangés dans `public/assets/urbexeur16/source/`).
+
+| Temps | Contenu |
+|---|---|
+| 0 → 1,5 s | Noir, viseur de caméra (REC, minutage). Ta lampe frontale grésille, s'allume et te révèle ; « CHARENTE · 16 » s'écrit en bas |
+| 1,5 → 3 s | Le viseur se range à droite : **EXPLORE** (bruit de déclencheur + tambour) |
+| 3 → 4,5 s | **DÉCOUVRE** : zoom vers toi et les fenêtres |
+| 4,5 → 6 s | **PARTAGE** : la caméra glisse vers ta lampe, qui s'emballe jusqu'à l'éblouissement |
+| 6 s | Flash blanc, gros impact : ton **logo** surgit, onde de choc, gerbe d'étincelles |
+| 6,5 → 9 s | Les verres du masque à gaz s'allument, des étincelles font le tour de l'anneau, reflet sur le métal |
+| 7,5 → 8,5 s | **EXPLORE · DÉCOUVRE · PARTAGE** apparaît sous le logo, un mot par temps |
+| 9 → 11 s | Dernier impact, braises, fondu au noir |
+
+- **Textes, zooms, rythme** : `src/urbexeur16/content.ts` (`WORDS`, `TAGLINE`, `HUD_PLACE`, `T`).
+- **Images** : `npm run assets:urbexeur16` (Python 3 + Pillow + NumPy) prépare, depuis `source/` :
+  le logo détouré (`logo.png`), la photo agrandie (`photo-hd.jpg`) et le fond flouté (`photo-blur.jpg`).
+  Pour changer de photo, remplace `source/photo-urbexeur.png`, relance la commande, puis indique
+  la position de la lampe frontale dans `PHOTO.lamp` (`content.ts`).
+- **Son** (musique + bruitages synthétisés, sans droits) : `npm run audio:urbexeur16` → `public/audio/urbexeur16.wav`.
+  Si tu changes un moment dans `T`, mets la même valeur en haut de `scripts/urbexeur16_audio.py`.
+- **Export** : `npm run render:urbexeur16` (son normalisé à −14 LUFS, le niveau de YouTube).
